@@ -1,5 +1,3 @@
-## Hi there, I'm Jaysen 👋
-
 I build enterprise systems for a living, and open-source / public software because I believe in it.
 
 - **Building:** [PublicTxt](https://github.com/publictxt), git-based plaintext collaboration where your notes stay yours and wikis can link to, follow and search each other
