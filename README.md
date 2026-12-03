@@ -6,4 +6,4 @@ I build enterprise systems for a living, and open-source / public software becau
 - **Approach:** domain modelling, TDD, code that stays easy to change
 - **Open to:** senior / lead roles, contract or permanent · Johannesburg-based, open to Durban, Cape Town or remote
 
-[jaysen.co.za](https://jaysen.co.za) · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
+[jaysen.co.za](https://jaysen.co.za) · [LinkedIn](https://www.linkedin.com/in/jaysennaidoo/)
